@@ -24,6 +24,9 @@ This repository contains all practical assignments and experiments completed dur
 - Machine Learning
 - Data Modelling Visualization
 - Industrial Internet of Things
+- UIUX
+- Computer Laboratory III (Computational Intelligence and Distributed Computing)
+- Computer Laboratory IV (Big Data Analytics and Deep Learning)
 
 
   
